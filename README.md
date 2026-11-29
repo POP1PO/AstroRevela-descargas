@@ -41,17 +41,14 @@ AstroRevela comprueba si están y, si faltan, te lleva a esa página.
 
 ## Color espectrofotométrico (opcional, el más fiel)
 
-En el paso **2 · Corregir** puedes calibrar el color con el **espectro real de cada estrella**
-(Gaia DR3) y las **curvas de tu sensor**, sin internet. Hacen falta dos descargas gratuitas del
-equipo de Siril; el botón **«Dónde descargar»** de AstroRevela te dice qué archivos necesita tu
-imagen:
+En el paso **2 · Corregir**, después de **«Resolver posición»**, pulsa
+**«⬇ Descargar e instalar lo necesario»**: AstroRevela descarga solo lo que necesita tu imagen
+(curvas de sensores y espectros Gaia de esa zona del cielo), te dice antes cuánto ocupa y lo deja
+instalado. Luego pulsa **«Aplicar color espectrofotométrico»**. El sensor se detecta solo a partir
+de la cámara; si no se reconoce, se usa la V50.
 
-1. **Espectros de Gaia** (`siril_cat1_healpix8_xpsamp_N.dat.bz2`; AstroRevela los descomprime solo):
-   <https://doi.org/10.5281/zenodo.13880498> — solo las zonas del cielo que fotografías.
-2. **Curvas de sensores y filtros** (`siril-spcc-database`):
-   <https://gitlab.com/free-astro/siril-spcc-database> — si tienes Siril 1.4, ya está en tu PC.
-
-Datos de la misión Gaia (ESA/DPAC). Extracto de espectros del equipo de Siril (CC BY 4.0) y base de curvas SPCC de Siril.
+Datos de la misión Gaia (ESA/DPAC). Extracto de espectros del equipo de Siril (CC BY 4.0) y base
+de curvas SPCC de Siril.
 
 ## Otras cosas útiles
 
