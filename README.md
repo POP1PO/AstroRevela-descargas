@@ -39,10 +39,20 @@ AstroRevela comprueba si están y, si faltan, te lleva a esa página.
    qué ha elegido y por qué.
 4. Si quieres, retoca a mano en los pasos 5 y 6 y exporta (se guarda como `…_manual`).
 
-## Beta testers
+## Otras cosas útiles
 
-Si algo falla, abre AstroRevela, ve a **Ayuda → Acerca de** para ver la versión y envía a
-Roberto una descripción del problema y, si puede ser, una captura de pantalla.
+- **◐ Antes / después** (o tecla **A**): compara al instante el apilado sin tocar con el resultado.
+- **StarNet**: si tienes StarNet2 o StarNet++ instalado, AstroRevela lo encuentra y lo usa solo.
+- **Archivo → Procesar varias carpetas (lote)**: procesa todas las sesiones de una carpeta seguidas.
+
+## Beta testers: si algo falla
+
+1. En AstroRevela, ve a **Ayuda → Crear informe para Roberto** y escribe en dos líneas qué
+   estabas haciendo.
+2. Se guarda en tu escritorio un archivo `AstroRevela-informe-….zip` (pequeño, **sin tus
+   imágenes**).
+3. Envíaselo a Roberto por **WhatsApp** o por correo a **rofear+astrorevela@gmail.com**
+   (el botón «Escribir correo» lo deja preparado; solo tienes que adjuntar el zip).
 
 ---
 
