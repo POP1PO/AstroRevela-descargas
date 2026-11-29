@@ -1,0 +1,5 @@
+Copyright (c) 2026 Roberto Ferrando. Todos los derechos reservados.
+
+Este programa y su código fuente son propiedad de su autor. No se permite
+copiar, modificar, distribuir ni usar este software o partes de él, con o sin
+fines comerciales, sin permiso previo y por escrito del autor.
