@@ -23,12 +23,17 @@ cree detalle.
 **Actualizaciones:** al abrirse, AstroRevela avisa si hay una versión nueva y la instala con un
 clic. También puedes buscarla en **Ayuda → Buscar actualizaciones**.
 
-## Recomendado: ASTAP y sus bases de estrellas
+## Lo que necesita AstroRevela (se instala con un botón)
 
-Para situar la imagen en el cielo, poner los nombres de los objetos y calibrar el color con
-estrellas reales sin internet, instala **ASTAP** con la base **D50** (o la adecuada a tu campo)
-y la base de color **V50** desde <https://www.hnsky.org/astap.htm>.
-AstroRevela comprueba si están y, si faltan, te lleva a esa página.
+Al abrirse, si falta algo, AstroRevela muestra la ventana **«Lo que necesita AstroRevela»** con:
+**ASTAP** (sitúa la imagen en el cielo), las bases de estrellas **D50** y **V50**, las **curvas de
+sensores** y los **espectros Gaia**. Pulsa **«⬇ Instalar lo que falta»** y se descarga e instala
+todo de uno en uno, sin hacer nada más, viendo qué hace, el porcentaje y el tiempo que queda.
+Si se corta, continúa donde se quedó. También está en **Ayuda → Comprobar lo necesario**.
+
+Espectros Gaia: puedes elegir bajarlos **solo cuando una imagen los necesite** (recomendado: se
+descargan solos después de que ASTAP reconozca la zona del cielo), **todos**, o los de tu
+**hemisferio**.
 
 ## Uso rápido
 
@@ -41,11 +46,10 @@ AstroRevela comprueba si están y, si faltan, te lleva a esa página.
 
 ## Color espectrofotométrico (opcional, el más fiel)
 
-En el paso **2 · Corregir**, después de **«Resolver posición»**, pulsa
-**«⬇ Descargar e instalar lo necesario»**: AstroRevela descarga solo lo que necesita tu imagen
-(curvas de sensores y espectros Gaia de esa zona del cielo), te dice antes cuánto ocupa y lo deja
-instalado. Luego pulsa **«Aplicar color espectrofotométrico»**. El sensor se detecta solo a partir
-de la cámara; si no se reconoce, se usa la V50.
+En el modo automático se aplica solo. A mano: en el paso **2 · Corregir**, después de
+**«Resolver posición»**, pulsa **«Aplicar color espectrofotométrico»**; si faltan espectros de esa
+zona, se descargan solos y se aplica. El sensor se detecta solo a partir de la cámara; si no se
+reconoce, se usa la V50.
 
 Datos de la misión Gaia (ESA/DPAC). Extracto de espectros del equipo de Siril (CC BY 4.0) y base
 de curvas SPCC de Siril.
@@ -53,7 +57,9 @@ de curvas SPCC de Siril.
 ## Otras cosas útiles
 
 - **◐ Antes / después** (o tecla **A**): compara al instante el apilado sin tocar con el resultado.
-- **StarNet**: si tienes StarNet2 o StarNet++ instalado, AstroRevela lo encuentra y lo usa solo.
+- **StarNet** (opcional): solo se usa si tú lo pides, en el paso **Separar**. Para usarlo también
+  en el modo automático, marca **«Usar StarNet también en el modo automático»**. No tiene descarga
+  directa: <https://www.starnetastro.com/cli-tools/starnet/>.
 - **Archivo → Procesar varias carpetas (lote)**: procesa todas las sesiones de una carpeta seguidas.
 
 ## Beta testers: si algo falla
