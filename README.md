@@ -43,6 +43,13 @@ descargan solos después de que ASTAP reconozca la zona del cielo), **todos**, o
    objeto: `NGC7822_auto.tif`, `NGC7822_auto.jpg`… y un archivo `_decisiones.txt` que explica
    qué ha elegido y por qué.
 4. Si quieres, retoca a mano en los pasos 5 y 6 y exporta (se guarda como `…_manual`).
+5. ¿Quieres cambiar algo de los pasos 1 a 4 (apilado, correcciones, estirado, estrellas)? Cámbialo y
+   pulsa **«↻ Recalcular con mis cambios»**: lo tuyo queda fijado y el automático recalcula el resto.
+   **«Soltar mis cambios»** vuelve al automático puro.
+
+El modo automático no necesita que elijas nada: detecta la cámara, el sensor y el filtro (por la
+cabecera de las fotos), instala lo que falte y usa todo lo disponible. Los deslizantes solo cambian
+con la rueda del ratón después de pulsar sobre ellos.
 
 ## Color espectrofotométrico (opcional, el más fiel)
 
@@ -57,8 +64,9 @@ de curvas SPCC de Siril.
 ## Otras cosas útiles
 
 - **◐ Antes / después** (o tecla **A**): compara al instante el apilado sin tocar con el resultado.
-- **StarNet** (opcional): solo se usa si tú lo pides, en el paso **Separar**. Para usarlo también
-  en el modo automático, marca **«Usar StarNet también en el modo automático»**. No tiene descarga
+- **StarNet** (opcional): la primera vez que pulses el automático te pregunta si quieres usarlo y te
+  explica las diferencias. Se puede cambiar en el paso **Separar** («Usar StarNet también en el modo
+  automático»). No tiene descarga
   directa: <https://www.starnetastro.com/cli-tools/starnet/>.
 - **Archivo → Procesar varias carpetas (lote)**: procesa todas las sesiones de una carpeta seguidas.
 
