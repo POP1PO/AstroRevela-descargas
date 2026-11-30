@@ -47,6 +47,11 @@ descargan solos después de que ASTAP reconozca la zona del cielo), **todos**, o
    pulsa **«↻ Recalcular con mis cambios»**: lo tuyo queda fijado y el automático recalcula el resto.
    **«Soltar mis cambios»** vuelve al automático puro.
 
+¿Ya tienes la imagen apilada en otro programa (Siril, DeepSkyStacker, ASIAIR…)? Pulsa
+**«⚡ Procesar automáticamente una imagen ya apilada»** (paso 1 o menú Archivo), elige el FITS o
+TIFF y AstroRevela hace todo lo demás solo. El resultado queda en una carpeta `AstroRevela` junto a
+la imagen.
+
 El modo automático no necesita que elijas nada: detecta la cámara, el sensor y el filtro (por la
 cabecera de las fotos), instala lo que falte y usa todo lo disponible. Los deslizantes solo cambian
 con la rueda del ratón después de pulsar sobre ellos.
