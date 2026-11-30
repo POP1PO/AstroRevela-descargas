@@ -71,9 +71,16 @@ de curvas SPCC de Siril.
 - **Paso 5 · Limpiar el cielo de fondo**: limpia el grano del cielo donde no hay nebulosa (el
   automático lo ajusta para que no se vea ni ampliando).
 - **◐ Antes / después** (o tecla **A**): compara al instante el apilado sin tocar con el resultado.
-- **StarNet** (opcional): la primera vez que pulses el automático te pregunta si quieres usarlo y te
-  explica las diferencias. Se puede cambiar en el paso **Separar** («Usar StarNet también en el modo
-  automático»). No tiene descarga
+- **StarNet y DeepSNR** (IA, opcionales, de [StarNet Software](https://starnetastro.com/)): la primera
+  vez que pulses el automático te pregunta si quieres usarlas. Si las eliges y no las tienes,
+  AstroRevela las descarga de su web oficial, comprueba que llegan enteras y las instala sola. Son
+  gratuitas y tienen sus propias condiciones de uso. Se cambia en los pasos **Corregir** (DeepSNR) y
+  **Separar** (StarNet).
+- **Copias para compartir**: el automático guarda también `…_redes.jpg` (2048 px, con tu firma
+  discreta si la pones en el paso 7) y `…_etiquetada.jpg` con los objetos del campo (M, NGC, IC,
+  Sh2, LBN, LDN, Barnard, vdB, Ced).
+- **Archivo → Comparar versiones…**: ve lado a lado `_auto`, `_auto_2`, `_manual`… con zoom
+  sincronizado. No tiene descarga
   directa: <https://www.starnetastro.com/cli-tools/starnet/>.
 - **Archivo → Procesar varias carpetas (lote)**: procesa todas las sesiones de una carpeta seguidas.
 
