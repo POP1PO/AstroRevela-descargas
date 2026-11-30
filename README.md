@@ -63,6 +63,8 @@ de curvas SPCC de Siril.
 
 ## Otras cosas útiles
 
+- **Paso 5 · Limpiar el cielo de fondo**: limpia el grano del cielo donde no hay nebulosa (el
+  automático lo ajusta para que no se vea ni ampliando).
 - **◐ Antes / después** (o tecla **A**): compara al instante el apilado sin tocar con el resultado.
 - **StarNet** (opcional): la primera vez que pulses el automático te pregunta si quieres usarlo y te
   explica las diferencias. Se puede cambiar en el paso **Separar** («Usar StarNet también en el modo
