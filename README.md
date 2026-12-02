@@ -2,15 +2,24 @@
 
 # AstroRevela
 
-Apilado y procesado de astrofotografía con los mínimos botones posibles, para Windows.
-Muestra lo que captó tu cámara, con sus colores reales: sin paletas inventadas ni IA que
-cree detalle.
+Apilado y procesado de astrofotografía con los mínimos botones posibles, para **Windows y Mac**.
+Muestra lo que captó tu cámara, con sus colores reales: sin paletas inventadas ni detalle
+inventado (la IA, StarNet y DeepSNR, solo se usa si tú la eliges).
 
 ## Descargar
 
-👉 **[Descargar la última versión](../../releases/latest)** → archivo `AstroRevela-Setup-X.Y.Z.exe`
+👉 **[Descargar la última versión](../../releases/latest)** y elige el archivo de tu ordenador:
 
-## Instalar
+| Ordenador | Archivo |
+|---|---|
+| Windows 10 / 11 (64 bits) | `AstroRevela-Setup-X.Y.Z.exe` |
+| Mac con procesador Intel | `AstroRevela-X.Y.Z-Mac-Intel.dmg` |
+| Mac con chip Apple (M1, M2, M3…) | `AstroRevela-X.Y.Z-Mac-Apple.dmg` |
+
+En el Mac, mira  → **Acerca de este Mac**: pone «Procesador … Intel» o «Chip Apple M…».
+La versión para Mac necesita **macOS 14 Sonoma o posterior**.
+
+## Instalar en Windows
 
 1. Abre el archivo `AstroRevela-Setup-….exe` que has descargado.
 2. Si Windows muestra **«Windows protegió su PC»**, pulsa **«Más información»** y después
@@ -22,6 +31,19 @@ cree detalle.
 
 **Actualizaciones:** al abrirse, AstroRevela avisa si hay una versión nueva y la instala con un
 clic. También puedes buscarla en **Ayuda → Buscar actualizaciones**.
+
+## Instalar en Mac
+
+1. Abre el `.dmg` y arrastra **AstroRevela** a **Aplicaciones**.
+2. La primera vez, macOS avisa de que no puede comprobar el desarrollador: AstroRevela es
+   gratuito y no está firmado con una cuenta de pago de Apple.
+   - **macOS 15 Sequoia o posterior:** intenta abrirla una vez; luego ve a **Ajustes del Sistema →
+     Privacidad y seguridad**, baja hasta el final y pulsa **«Abrir igualmente»**.
+   - **macOS 14 Sonoma:** en Aplicaciones, clic derecho (o Control + clic) sobre AstroRevela →
+     **Abrir** → **Abrir**.
+   - Si aun así no abre, en el Terminal: `xattr -dr com.apple.quarantine /Applications/AstroRevela.app`
+3. Solo hace falta la primera vez. Al actualizar, AstroRevela descarga el `.dmg` nuevo y lo abre:
+   arrastra otra vez AstroRevela a Aplicaciones y acepta sustituirla.
 
 ## Lo que necesita AstroRevela (se instala con un botón)
 
