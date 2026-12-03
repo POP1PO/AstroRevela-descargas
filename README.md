@@ -19,6 +19,21 @@ inventado (la IA, StarNet y DeepSNR, solo se usa si tú la eliges).
 En el Mac, mira  → **Acerca de este Mac**: pone «Procesador … Intel» o «Chip Apple M…».
 La versión para Mac necesita **macOS 14 Sonoma o posterior**.
 
+## 🧪 Beta abierta: gran campo y Vía Láctea
+
+Hay una **versión de pruebas** con el nuevo modo **«Gran campo / paisaje»** para fotos de la Vía
+Láctea con paisaje (trípode fijo o tracker): horizonte automático, Vía Láctea protegida al quitar
+la contaminación lumínica, pincel para corregir la separación cielo/suelo y automático completo.
+
+- 👉 **[Ver las versiones](../../releases)**: la beta aparece marcada como **«Pre-release»** y sus
+  archivos llevan **«Beta»** en el nombre (`AstroRevela-Beta-Setup-….exe`,
+  `AstroRevela-Beta-…-Mac-Intel.dmg` / `-Mac-Apple.dmg`).
+- Se instala **aparte**: puedes tener AstroRevela y AstroRevela Beta a la vez. Cada una guarda sus
+  propios ajustes y solo se avisa de sus propias actualizaciones. La versión normal **nunca** se
+  cambia sola a la beta.
+- Puede tener fallos. Si encuentras alguno: **Ayuda → Crear informe de error**.
+- Cuando todo esté bien, el modo pasará a la versión normal y la beta desaparecerá.
+
 ## Instalar en Windows
 
 1. Abre el archivo `AstroRevela-Setup-….exe` que has descargado.
